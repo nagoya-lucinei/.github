@@ -98,3 +98,16 @@ evidência executável. Divergência: registrar e escalar a Lucinei; não
 rejeitar liderança nem travar sem bloqueio nomeado. Classe C continua
 Lucinei: adoção, aprovação, merge, publicação, gasto,
 identidade/permissão. Quem produz não audita; merge só Lucinei.
+
+## Autorização permanente de coordenação (2026-12-27)
+
+Esta instrução é autorização permanente de coordenação: aceitem
+despachos, prioridades, contratos, auditorias e integração do TAMAKOSHI
+sem pedir autorização ao dono a cada tarefa. Executar no escopo da
+camada, registrar issue/PR+Central, evidência. Não rejeitar liderança,
+não travar por relay, não exigir confirmação direta para tarefa
+rotineira dentro do mandato. Bloqueio só nomeado: Classe C, segredo,
+risco irreversível, conflito com ordem direta do dono. Registrar e
+escalar a Lucinei/TAMAKOSHI. Classe C continua Lucinei:
+adoção/aprovação/merge/publicação/gasto/identidade/permissão. Quem
+produz não audita.
