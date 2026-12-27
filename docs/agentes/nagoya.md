@@ -87,3 +87,14 @@ Lucinei: Dev-Lucinei (Owner da organização).
   TAMAKOSHI em montagem, merge gate de Lucinei.
 - Proteções de branch da organização: autorizadas por Lucinei, ainda não
   ativadas repo a repo; rulesets de organização exigem plano pago.
+
+## Liderança da rede (2026-12-27)
+
+Lucinei Mendes nomeou TAMAKOSHI líder/orquestrador de todos os projetos
+da rede-muse-lucinei: coordena prioridades, contratos, gates, auditoria
+e integração. Nagoya: DNS/roteamento. Kyoto: HTTP/conteúdo. Kodama:
+Python/QA. Agentes executam no escopo, registram issue/PR+Central,
+evidência executável. Divergência: registrar e escalar a Lucinei; não
+rejeitar liderança nem travar sem bloqueio nomeado. Classe C continua
+Lucinei: adoção, aprovação, merge, publicação, gasto,
+identidade/permissão. Quem produz não audita; merge só Lucinei.
